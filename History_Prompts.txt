@@ -1,0 +1,386 @@
+SMART HOSPITAL MANAGEMENT SYSTEM
+
+History_Prompts.txt
+
+PROMPT 01
+
+Bạn là Senior Healthcare Consultant, Business Analyst và System Analyst.
+
+Hãy phân tích bài toán quản lý bệnh viện đa khoa theo hướng chuyển đổi số.
+
+Yêu cầu:
+
+* Mô tả bối cảnh hiện tại (AS-IS Process).
+* Phân tích các khó khăn của mô hình quản lý truyền thống.
+* Đề xuất mô hình Smart Hospital (TO-BE Process).
+* Xác định Business Goals.
+* Xác định Stakeholders.
+* Đề xuất các Actors phù hợp cho hệ thống.
+* Giải thích lý do lựa chọn từng Actor.
+
+---
+
+PROMPT 02
+
+Dựa trên kết quả phân tích ở trên.
+
+Hãy xác định:
+
+* Phạm vi dự án (Project Scope).
+* In Scope.
+* Out Of Scope.
+* Các Module chính của hệ thống.
+* Mục tiêu của từng Module.
+* Trách nhiệm của từng Actor.
+
+Trình bày dưới dạng bảng chuyên nghiệp.
+
+---
+
+PROMPT 03
+
+Hãy xây dựng danh sách Business Rules cho hệ thống Smart Hospital.
+
+Yêu cầu:
+
+* Tối thiểu 15 Business Rules.
+* Đánh số BR-01 đến BR-15.
+* Mỗi Business Rule phải mô tả rõ điều kiện và ràng buộc nghiệp vụ.
+
+---
+
+PROMPT 04
+
+Hãy xây dựng Functional Requirements và Non Functional Requirements.
+
+Yêu cầu:
+
+* Tối thiểu 30 Functional Requirements.
+* Tối thiểu 15 Non Functional Requirements.
+* Đánh số FR-01 đến FR-30.
+* Đánh số NFR-01 đến NFR-15.
+* Phân loại theo từng Module.
+
+---
+
+PROMPT 05
+
+Hãy viết User Stories cho các Actor sau:
+
+* Patient
+* Doctor
+* Receptionist
+* Admin
+
+Yêu cầu:
+
+* Mỗi Actor tối thiểu 8 User Stories.
+* Theo định dạng:
+
+As a ...
+I want ...
+So that ...
+
+Sau đó sinh Product Backlog và mức độ ưu tiên:
+
+* High
+* Medium
+* Low
+
+---
+
+PROMPT 06
+
+Dựa trên User Stories.
+
+Hãy xây dựng Use Case Diagram bằng Mermaid.
+
+Yêu cầu:
+
+* Đủ tất cả Actors.
+* Mỗi Actor có ít nhất 4 Use Cases.
+* Áp dụng Include và Extend nếu phù hợp.
+* Tuân thủ chuẩn UML.
+
+---
+
+PROMPT 07
+
+Đóng vai Senior Solution Architect.
+
+Hãy rà soát Use Case Diagram vừa tạo.
+
+Kiểm tra:
+
+* Thiếu Actor nào không.
+* Thiếu Use Case nào không.
+* Sai quan hệ Include hoặc Extend không.
+
+Đặc biệt kiểm tra các nghiệp vụ:
+
+* Appointment Management
+* Medical Record Management
+* Invoice Management
+* Payment Management
+
+Sau đó cập nhật lại sơ đồ hoàn chỉnh.
+
+---
+
+PROMPT 08
+
+Từ toàn bộ nghiệp vụ đã phân tích.
+
+Hãy thiết kế Database Schema.
+
+Yêu cầu:
+
+* Liệt kê toàn bộ bảng dữ liệu.
+* Xác định Primary Key.
+* Xác định Foreign Key.
+* Chuẩn hóa theo chuẩn 3NF.
+* Giải thích chức năng của từng bảng.
+
+---
+
+PROMPT 09
+
+Đóng vai Database Architect.
+
+Hãy kiểm tra Database Schema.
+
+Xác định:
+
+* Dữ liệu dư thừa.
+* Quan hệ chưa hợp lý.
+* Bảng còn thiếu.
+* Thuộc tính còn thiếu.
+
+Bổ sung các trường trạng thái cần thiết như:
+
+* Appointment Status
+* Payment Status
+* User Status
+
+Sau đó cập nhật lại Database Schema.
+
+---
+
+PROMPT 10
+
+Dựa trên Database Schema đã hoàn thiện.
+
+Hãy tạo ERD bằng Mermaid.
+
+Yêu cầu:
+
+* Thể hiện đầy đủ quan hệ 1-N.
+* Thể hiện đầy đủ quan hệ N-N.
+* Hiển thị Cardinality.
+* Đồng bộ hoàn toàn với Database Schema.
+
+---
+
+PROMPT 11
+
+Đóng vai Database Architect.
+
+Hãy rà soát ERD.
+
+Kiểm tra:
+
+* Quan hệ dữ liệu.
+* Cardinality.
+* Primary Keys.
+* Foreign Keys.
+* Tính chuẩn hóa dữ liệu.
+
+Sau đó tối ưu ERD và xuất lại phiên bản hoàn chỉnh.
+
+---
+
+PROMPT 12
+
+Hãy thiết kế các sơ đồ nghiệp vụ bằng Mermaid.
+
+Bao gồm:
+
+1. Activity Diagram cho quy trình đặt lịch khám.
+2. Activity Diagram cho quy trình thanh toán.
+3. Sequence Diagram cho quy trình đặt lịch khám.
+4. Sequence Diagram cho quy trình tạo bệnh án.
+5. State Diagram cho Appointment.
+
+---
+
+PROMPT 13
+
+Hãy thiết kế kiến trúc hệ thống Backend.
+
+Công nghệ sử dụng:
+
+* Java 21
+* Spring Boot 3
+* MySQL
+* JWT
+
+Yêu cầu:
+
+* Layered Architecture.
+* Component Diagram.
+* Deployment Diagram.
+* Security Architecture.
+
+Giải thích vai trò của từng thành phần.
+
+---
+
+PROMPT 14
+
+Hãy thiết kế REST API Specification.
+
+Bao gồm:
+
+* Authentication APIs
+* User APIs
+* Doctor APIs
+* Appointment APIs
+* Medical Record APIs
+* Prescription APIs
+* Invoice APIs
+* Payment APIs
+
+Định dạng:
+
+Method
+Endpoint
+Request
+Response
+HTTP Status
+
+---
+
+PROMPT 15
+
+Đóng vai Senior Backend Architect.
+
+Hãy review toàn bộ API Design.
+
+Đánh giá:
+
+* RESTful Standards.
+* Endpoint Naming Convention.
+* HTTP Status Codes.
+* Validation Rules.
+* Error Response Format.
+
+Sau đó đề xuất cải tiến và cập nhật lại API.
+
+---
+
+PROMPT 16
+
+Hãy sinh cấu trúc dự án Spring Boot hoàn chỉnh.
+
+Bao gồm các package:
+
+* controller
+* service
+* repository
+* entity
+* dto
+* mapper
+* security
+* config
+* exception
+
+Yêu cầu:
+
+* Tuân thủ SOLID.
+* Tuân thủ Clean Architecture.
+* Dễ mở rộng và bảo trì.
+
+---
+
+PROMPT 17
+
+Dựa trên ERD và REST API.
+
+Hãy sinh:
+
+* Entity Classes.
+* Repository Layer.
+* Service Layer.
+* Controller Layer.
+* DTO Classes.
+* Mapper Classes.
+
+Tạo đầy đủ CRUD APIs cho tất cả Module.
+
+---
+
+PROMPT 18
+
+Cấu hình:
+
+* Spring Security.
+* JWT Authentication.
+* Role Based Authorization.
+* Global Exception Handler.
+* Bean Validation.
+* Logging.
+
+Đồng thời đề xuất các biện pháp bảo mật chống:
+
+* SQL Injection.
+* XSS.
+* Brute Force Attack.
+
+---
+
+PROMPT 19
+
+Hãy xây dựng kế hoạch kiểm thử hệ thống.
+
+Bao gồm:
+
+* Unit Test.
+* Integration Test.
+* Security Test.
+
+Sinh:
+
+* Test Cases.
+* Test Scenarios.
+* JUnit 5 Test Classes.
+* Mockito Test Classes.
+
+Yêu cầu tối thiểu 20 Test Cases.
+
+---
+
+PROMPT 20
+
+Đóng vai Senior System Analyst.
+
+Hãy kiểm tra tính nhất quán giữa:
+
+* Business Requirements
+* User Stories
+* Use Case Diagram
+* ERD
+* REST APIs
+* Source Code
+
+Phát hiện các điểm chưa đồng bộ và đề xuất chỉnh sửa.
+
+Sau đó xuất bản tài liệu SRS hoàn chỉnh theo chuẩn IEEE SRS.
+
+Yêu cầu:
+
+* Đồng bộ với Source Code.
+* Đồng bộ với ERD.
+* Đồng bộ với API Design.
+* Không có nội dung rác từ AI.
+* Trình bày học thuật.
+* Sẵn sàng xuất PDF và nộp GitHub.
